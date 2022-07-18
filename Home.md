@@ -26,5 +26,5 @@ En esta guía encontrará diferentes microcontenidos, enlaces y ayudas para la c
 | Gestión con Visual Studio Code  |         |
 
 
-## Recursos Markdown para escritura de e-Books y repositorios
+## Recursos Markdown para escritura de e-Books y documentación wiki
 
