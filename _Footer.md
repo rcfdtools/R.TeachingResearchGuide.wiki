@@ -5,7 +5,7 @@ R.TeachingResearchGuide es de uso libre para fines académicos, conoce nuestra [
 
 ### wiki & listado de actividades disponibles
 
-Encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con R.LTWB, en la sección [wiki](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) de este repositorio.
+Encuentra el índice de todas las actividades, scripts, herramientas, cláusulas, condiciones de uso y como colaborar con R.TeachingResearchGuide, en la sección [wiki](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) de este repositorio.
 
 
 ### Clonación
