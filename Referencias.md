@@ -14,6 +14,7 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 ### Markdown
 
 * https://www.markdownguide.org/basic-syntax/
+* https://www.markdownguide.org/extended-syntax/
 * https://raw.githubusercontent.com/admnll/ecuaciones-latex-word-markdown/master/markdown.md
 * https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
