@@ -29,3 +29,6 @@ En esta guía encontrará diferentes microcontenidos, enlaces y ayudas para la c
 
 ## Recursos Markdown para escritura de e-Books y documentación wiki
 
+Equation sample with LaTex
+
+$\[x = \frac{{ - b \pm \sqrt {({b^2} - 4ac))} }}{{2a}}\]$
