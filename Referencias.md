@@ -4,6 +4,7 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 
 ### Referencias generales
 
+* https://github.blog/
 * https://docs.github.com/es
 * https://docs.github.com/es/education
 * https://buttons.github.io/
