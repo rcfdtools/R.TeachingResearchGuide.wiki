@@ -31,5 +31,4 @@ En esta guía encontrará diferentes microcontenidos, enlaces y ayudas para la c
 
 Equation sample with LaTeX
 
-$\[x = \frac{{ - b \pm \sqrt {({b^2} - 4ac))} }}{{2a}}\]$
 $x = \frac{{ - b \pm \sqrt {({b^2} - 4ac))} }}{{2a}}\$
