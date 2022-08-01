@@ -14,9 +14,9 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 | Dataset                              | Tablas, libros, bases de datos, archivos .csv y cualquier tipo de datos tabulable.                             | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconDataset.svg) #696368          | 105, 99, 104 |
 
 
-Ejemplo con [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx)
+Ejemplo diagrama de flujo con [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx)
 <div align="center">
-  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="40%"><br>
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.svg" width="40%"><br>
   <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub><br><br>
 </div>
 
@@ -43,3 +43,8 @@ Texto descriptivo a pie de imagen
 | Ingeniería Biomédica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaBiomedica.svg) #85C7C6    | 133, 199, 198 |
 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
+
+Ejemplo diagrama de clasificación con [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx)
+<div align="center">
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample.svg" width="80%"><br>
+</div>
