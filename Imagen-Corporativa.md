@@ -13,4 +13,4 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 | Proceso automático o semiautomático  | Proceso que puede ser ejecutado automáticamente a través de una herramienta computacional. Borde con guiones.  |   #EA4D35   | 234, 77, 53  |
 | Dataset                              | Tablas, libros, bases de datos, archivos .csv y cualquier tipo de datos tabulable.                             |   #696368   | 105, 99, 104 |
 
-<span style="color: green"> Some green text </span>
+<div style="color: green"> Some green text </div>
