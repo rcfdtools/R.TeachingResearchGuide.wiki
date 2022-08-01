@@ -64,5 +64,17 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 > Exportar en formato vectorial .svg. Fuente tipográfica Seoge Ui para homologación a fuentes tipográficas estándar de GitHub.
 
 
+### Iconografía
+
+|        Ícono        | shortcode             | Utilidad                                                                                       |
+|:-------------------:|:----------------------|:-----------------------------------------------------------------------------------------------|
+|       :house:       | `:house:`             | Ir al inicio de la documentación wiki                                                          |
+|     :beginner:      | `:beginner:`          | Solicitar a través de discusiones: ayuda, soporte enviar preguntas o respuestas o enviar ideas |
+|   :mortar_board:    | `:mortar_board:`      | Referenciar otra actividad previa o indicar como aprender.                                     |
+| :open_file_folder:  | `:open_file_folder:`  | Elemento descargable mediante uno o varios enlaces.                                            |
+
+
+
+
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
 |-----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
