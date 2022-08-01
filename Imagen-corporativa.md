@@ -69,7 +69,7 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 |        Ícono        | shortcode             | Utilidad                                                                                             |
 |:-------------------:|:----------------------|:-----------------------------------------------------------------------------------------------------|
 |       :house:       | `:house:`             | Ir al inicio de la documentación wiki o del catálogo general de actividades del curso o del proyecto |
-|     :beginner:      | `:beginner:`          | Solicitar a través de discusiones: ayuda, soporte enviar preguntas o respuestas o enviar ideas       |
+|     :beginner:      | `:beginner:`          | Solicitar a través de discusiones: ayuda, soporte, enviar preguntas o respuestas, ideas...           |
 |   :mortar_board:    | `:mortar_board:`      | Referenciar otra actividad previa o indicar como aprender.                                           |
 | :open_file_folder:  | `:open_file_folder:`  | Elemento descargable mediante uno o varios enlaces.                                                  |
 
