@@ -26,15 +26,19 @@ Texto descriptivo a pie de imagen
 
 ### Colores genéricos por facultad
 
-| Facultad                   | Hexadecimal                                                                                                                              | RGB          |
-|:---------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:-------------|
-| Ingeniería Civil           | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000        | 153, 0, 0    |
-| Ingeniería Industrial      | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaIndustrial.svg) #CC6633   | 204, 102, 51 |
-| Ingeniería Eléctrica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectrica.svg) #210042    | 33, 0, 66    |
-| Ingeniería Sistemas        | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaSistemas.svg) #004B19     | 0, 75, 25    |
-| Ingeniería Electrónica     | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectronica.svg) #003399  | 0, 51, 133   |
-| Economía                   | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconEconomia.svg) #007AA0               | 0, 122, 160  |
-| Administración de Empresas | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconAdministracionEmpresas.svg) #90006F | 144, 0, 111  |
-| Matemáticas                | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconMatematicas.svg) #003366            | 0, 51, 102   |
+| Facultad                   | Hexadecimal                                                                                                                              | RGB           |
+|:---------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------|
+| Ingeniería Civil           | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000        | 153, 0, 0     |
+| Ingeniería Industrial      | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaIndustrial.svg) #CC6633   | 204, 102, 51  |
+| Ingeniería Eléctrica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectrica.svg) #210042    | 33, 0, 66     |
+| Ingeniería Sistemas        | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaSistemas.svg) #004B19     | 0, 75, 25     |
+| Ingeniería Electrónica     | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectronica.svg) #003399  | 0, 51, 133    |
+| Economía                   | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconEconomia.svg) #007AA0               | 0, 122, 160   |
+| Administración de Empresas | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconAdministracionEmpresas.svg) #90006F | 144, 0, 111   |
+| Matemáticas                | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconMatematicas.svg) #003366            | 0, 51, 102    |
+| Ingeniería Mecánica        | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaMecanica.svg) #FFCC00     | 255, 204, 0   |
+| Ingeniería Ambiental       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaAmbiental.svg) #7BBA25    | 123, 186, 37  |
+| Ingeniería Estadística     | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaEstadistica.svg) #00D900  | 0, 217, 0     |
+| Ingeniería Biomédica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaBiomedica.svg) #85C7C6    | 133, 199, 198 |
 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
