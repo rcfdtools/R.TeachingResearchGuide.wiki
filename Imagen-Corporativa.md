@@ -27,6 +27,7 @@ Texto descriptivo a pie de imagen
 
 ### Colores generales por facultad y para diagramas de clasificación e ilustraciones
 
-| Facultad         | Hexadecimal                                                                                                                       | RGB       |
-|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------|:----------|
-| Ingeniería Civil | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000 | 153, 0, 0 |
+| Facultad              | Hexadecimal                                                                                                                            | RGB          |
+|:----------------------|:---------------------------------------------------------------------------------------------------------------------------------------|:-------------|
+| Ingeniería Civil      | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000      | 153, 0, 0    |
+| Ingeniería Industrial | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaIndustrial.svg) #CC6633 | 204, 102, 51 |
