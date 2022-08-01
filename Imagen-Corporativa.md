@@ -44,7 +44,13 @@ Texto descriptivo a pie de imagen
 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
 
-Ejemplo diagrama de clasificación con [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
+Ejemplo diagrama de clasificación con borde en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
-  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample.svg" width="80%"><br>
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample.svg" width="100%"><br>
 </div>
+
+Ejemplo diagrama de clasificación con relleno en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
+<div align="center">
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample1.svg" width="100%"><br>
+</div>
+
