@@ -13,9 +13,8 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 | Proceso automático o semiautomático  | Proceso que puede ser ejecutado automáticamente a través de una herramienta computacional. Borde con guiones.  | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconAutomaticProcess.svg) #EA4D35 | 234, 77, 53  |
 | Dataset                              | Tablas, libros, bases de datos, archivos .csv y cualquier tipo de datos tabulable.                             | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconDataset.svg) #696368          | 105, 99, 104 |
 
-Ejemplo
-
 <div align="center">
+  Ejemplo
   <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="40%"><br>
   <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub><br><br>
 </div>
@@ -25,9 +24,12 @@ Texto descriptivo a pie de imagen
 <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub>
 ```
 
-### Colores generales por facultad y para diagramas de clasificación e ilustraciones
+### Colores genéricos por facultad
 
 | Facultad              | Hexadecimal                                                                                                                            | RGB          |
 |:----------------------|:---------------------------------------------------------------------------------------------------------------------------------------|:-------------|
 | Ingeniería Civil      | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000      | 153, 0, 0    |
 | Ingeniería Industrial | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaIndustrial.svg) #CC6633 | 204, 102, 51 |
+| Ingeniería Eléctrica  | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectrica.svg) #210042  | 33, 0, 66    |
+
+> Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
