@@ -10,6 +10,8 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * https://buttons.github.io/
 * https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
 * https://riptutorial.com/github/example/31774/follow-button
+* https://pages.github.com/
+* https://docs.github.com/en/pages
 
 
 ### Markdown
