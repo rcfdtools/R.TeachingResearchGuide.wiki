@@ -15,7 +15,9 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 
 Ejemplo
 
-![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png)
+<div align="center">
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="60%"><br>
+</div>
 
 Texto descriptivo a pie de imagen
 ```
