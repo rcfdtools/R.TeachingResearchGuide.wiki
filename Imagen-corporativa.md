@@ -27,6 +27,8 @@ Texto descriptivo a pie de imagen
 
 ### Colores genéricos por facultad
 
+<div align="center">
+
 | Facultad                   | Hexadecimal                                                                                                                              | RGB           |
 |:---------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------|
 | Ingeniería Civil           | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000        | 153, 0, 0     |
@@ -41,6 +43,8 @@ Texto descriptivo a pie de imagen
 | Ingeniería Ambiental       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaAmbiental.svg) #7BBA25    | 123, 186, 37  |
 | Ingeniería Estadística     | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaEstadistica.svg) #00D900  | 0, 217, 0     |
 | Ingeniería Biomédica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaBiomedica.svg) #85C7C6    | 133, 199, 198 |
+
+</div>
 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
 
