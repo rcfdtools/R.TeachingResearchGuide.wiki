@@ -46,11 +46,11 @@ Texto descriptivo a pie de imagen
 
 Ejemplo diagrama de clasificación con borde en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
-  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample.svg" width="100%"><br>
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample.svg" width="100%"><br><br>
 </div>
 
 Ejemplo diagrama de clasificación con relleno en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
-  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample1.svg" width="100%"><br>
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample1.svg" width="100%"><br><br>
 </div>
 
