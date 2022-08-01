@@ -13,8 +13,9 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 | Proceso automático o semiautomático  | Proceso que puede ser ejecutado automáticamente a través de una herramienta computacional. Borde con guiones.  | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconAutomaticProcess.svg) #EA4D35 | 234, 77, 53  |
 | Dataset                              | Tablas, libros, bases de datos, archivos .csv y cualquier tipo de datos tabulable.                             | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconDataset.svg) #696368          | 105, 99, 104 |
 
+
+Ejemplo con [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx)
 <div align="center">
-  Ejemplo
   <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="40%"><br>
   <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub><br><br>
 </div>
