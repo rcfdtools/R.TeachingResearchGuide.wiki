@@ -25,9 +25,9 @@ Texto descriptivo a pie de imagen
 <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub>
 ```
 
-### Colores genéricos por facultad
-
 <div align="center">
+
+### Colores genéricos por facultad
 
 | Facultad                   | Hexadecimal                                                                                                                              | RGB           |
 |:---------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------|
