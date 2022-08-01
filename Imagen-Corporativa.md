@@ -16,7 +16,8 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 Ejemplo
 
 <div align="center">
-  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="60%"><br>
+  <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png" width="40%"><br>
+  <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub>
 </div>
 
 Texto descriptivo a pie de imagen
