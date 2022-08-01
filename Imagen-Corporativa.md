@@ -24,3 +24,9 @@ Texto descriptivo a pie de imagen
 ```
 <sub>Convenciones generales en diagramas: clases de entidad en azul, dataset en gris oscuro, grillas en color verde, geo-procesos en rojo, procesos automáticos o semiautomáticos en guiones rojos y procesos manuales en amarillo. Líneas conectoras con guiones corresponden a procedimientos opcionales.</sub>
 ```
+
+### Colores generales por facultad y para diagramas de clasificación e ilustraciones
+
+| Facultad         | Hexadecimal                                                                                                                       | RGB       |
+|:-----------------|:----------------------------------------------------------------------------------------------------------------------------------|:----------|
+| Ingeniería Civil | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000 | 153, 0, 0 |
