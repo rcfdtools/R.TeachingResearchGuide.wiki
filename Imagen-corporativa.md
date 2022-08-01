@@ -44,17 +44,17 @@ Texto descriptivo a pie de imagen
 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
 
-Ejemplo 1 diagrama de clasificación con borde en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
+Ejemplo estilo 1 - diagrama de clasificación con borde en color genérico desde [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
   <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample1.svg" width="100%"><br><br>
 </div>
 
-Ejemplo 2 diagrama de clasificación con relleno en color en [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
+Ejemplo estilo 2 - diagrama de clasificación con relleno en color genérico desde [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
   <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample2.svg" width="100%"><br><br>
 </div>
 
-Ejemplo 3 diagrama de clasificación con fuente y conectores en color desde [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
+Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color genérico desde [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
 <div align="center">
   <br><img alt="R.TeachingResearchGuide" src="https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/ClassificationChartSample3.svg" width="100%"><br><br>
 </div>
