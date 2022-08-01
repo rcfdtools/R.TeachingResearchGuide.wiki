@@ -2,9 +2,14 @@
 
 La imagen o entidad corporativa es la manera en la que una empresa, firma o comercio se presenta a sí misma al público, tanto como a clientes o a inversores como a empleados. Se puede ver típicamente en logotipos y en el uso de marcas registradas, pero también puede incluir cosas como el diseño de producto, la publicidad, las relaciones públicas, etcétera. Es el objetivo principal de la comunicación institucional de una empresa, con el propósito de construir y mantener su identidad para que coincidan y facilite sus objetivos de negocio. Es creada sobre todo por personas idóneas en diseño gráfico, utilizando principalmente campañas comunicacionales, plataformas digitales y otras formas de promoción.
 
-### Colores para diagramas de procesos
+### Colores en diagramas de procesos
 
-| Elemento         | Descripción                                                                               | Hexadecimal | RGB               |
-|------------------|-------------------------------------------------------------------------------------------|-------------|-------------------|
-| Clase de entidad | Elementos tales como vectores CAD, archivos de formas geométricas, elementos geométricos. | #4C85F4     | R:76 G:133 B:244  |
+| Elemento                            | Descripción                                                                                                   | Hexadecimal | RGB              |
+|-------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------|------------------|
+| Clase de entidad                    | Vectores CAD, archivos de formas geométricas, elementos geométricos. Borde continuo.                          | #4C85F4     | R:76 G:133 B:244 |
+| Grilla ráster                       | Grillas en formato GeoTIFF, Grid, EWC y formatos de imagen georeferenciada. Borde continuo.                   | #3EA853     | R:62 G:168 B:83  |
+| Proceso manual                      | Proceso no automatizado que requiere ser ejecutado paso a paso de forma manual. Borde continuo.               | #FBBC0E     | R:251 G:188 B:14 |
+| Geoproceso                          | Proceso automático ejecutado a través de una herramienta que genera datos geográficos. Borde continuo.        | #EA4D35     | R:234 G:77 B:53  |
+| Proceso automático o semiautomático | Proceso que puede ser ejecutado automáticamente a través de una herramienta computacional. Borde con guiones. | #EA4D35     | R:234 G:77 B:53  |
+| Dataset                             | Tablas, libros, bases de datos, archivos .csv y cualquier tipo de datos tabulable.                            | #696368     | R:105 G:99 B:104  |
 
