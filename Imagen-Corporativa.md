@@ -2,7 +2,7 @@
 
 La imagen o entidad corporativa es la manera en la que una empresa, firma o comercio se presenta a sí misma al público, tanto como a clientes o a inversores como a empleados. Se puede ver típicamente en logotipos y en el uso de marcas registradas, pero también puede incluir cosas como el diseño de producto, la publicidad, las relaciones públicas, etcétera. Es el objetivo principal de la comunicación institucional de una empresa, con el propósito de construir y mantener su identidad para que coincidan y facilite sus objetivos de negocio. Es creada sobre todo por personas idóneas en diseño gráfico, utilizando principalmente campañas comunicacionales, plataformas digitales y otras formas de promoción. https://es.wikipedia.org/wiki/Imagen_corporativa
 
-### Colores en diagramas de procesos
+### Colores en diagramas de procesos o diagramas de flujo
 
 | Elemento                             | Descripción                                                                                                    | Hexadecimal                                                                                                                        | RGB          |
 |:-------------------------------------|:---------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------|:-------------|
@@ -15,8 +15,7 @@ La imagen o entidad corporativa es la manera en la que una empresa, firma o come
 
 Ejemplo
 
-![R.TeachingResearchGuide](https://github.com/rcfdtools/R.LTWB/blob/main/Section01/CaseStudy/Graph/ZonaHidrografica2013.png)
-FLowChartSample
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/FLowChartSample.png)
 
 Texto descriptivo a pie de imagen
 ```
