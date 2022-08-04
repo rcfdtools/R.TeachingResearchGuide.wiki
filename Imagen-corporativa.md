@@ -74,6 +74,7 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 | :open_file_folder: | `:open_file_folder:` | Elemento descargable mediante uno o varios enlaces.                                                  |
 |       :new:        | `:new:`              | Elemento nuevo en cualquier sección, actividad o en documentación.                                   |
 |   :lady_beetle:    | `:lady_beetle:`      | Solución de errores o bugs.                                                                          |
+|     :student:      | `:student:`          | Actividades complementarias que deben ser desarroladas por el estudiante.                            |
 
 
 
