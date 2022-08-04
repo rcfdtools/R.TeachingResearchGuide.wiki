@@ -66,13 +66,14 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 
 ### Iconografía
 
-|        Ícono        | shortcode            | Utilidad                                                                                             |
-|:-------------------:|:---------------------|:-----------------------------------------------------------------------------------------------------|
-|       :house:       | `:house:`            | Ir al inicio de la documentación wiki o del catálogo general de actividades del curso o del proyecto |
-|     :beginner:      | `:beginner:`         | Solicitar a través de discusiones: ayuda, soporte, enviar preguntas o respuestas, ideas...           |
-|   :mortar_board:    | `:mortar_board:`     | Referenciar otra actividad previa o indicar como aprender.                                           |
-| :open_file_folder:  | `:open_file_folder:` | Elemento descargable mediante uno o varios enlaces.                                                  |
-|        :new:        | `:new:`              | Elemento nuevo en cualquier sección, actividad o en documentación.                                   |
+|       Ícono        | shortcode            | Utilidad                                                                                             |
+|:------------------:|:---------------------|:-----------------------------------------------------------------------------------------------------|
+|      :house:       | `:house:`            | Ir al inicio de la documentación wiki o del catálogo general de actividades del curso o del proyecto |
+|     :beginner:     | `:beginner:`         | Solicitar a través de discusiones: ayuda, soporte, enviar preguntas o respuestas, ideas...           |
+|   :mortar_board:   | `:mortar_board:`     | Referenciar otra actividad previa o indicar como aprender.                                           |
+| :open_file_folder: | `:open_file_folder:` | Elemento descargable mediante uno o varios enlaces.                                                  |
+|       :new:        | `:new:`              | Elemento nuevo en cualquier sección, actividad o en documentación.                                   |
+|   :lady_beetle:    | `:lady_beetle:`      | Solución de errores o bugs.                                                                          |
 
 
 
