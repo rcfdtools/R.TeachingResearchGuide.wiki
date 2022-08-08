@@ -122,6 +122,8 @@ Para el desarrollo de cada actividad, internamente se subdivide el contenido inc
 
 > Dentro de las actividades no se utiliza el nivel jerárquico 1 correspondiente a títulos principales o en HTML el nivel H1, debido a que la jerarquía principal de nivel 1 es utilizada por la sección.
 
+En el [este enlace](https://github.com/rcfdtools/R.LTWB/tree/main/Section03/CNEStation) encontrarás un ejemplo con los elementos descritos anteriormente que hacen parte de una clase o activida.
+
 
 ### Formato y secuencia para producción de videos
 
