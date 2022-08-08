@@ -96,6 +96,7 @@ Para la estructura general de los cursos, se utilizarán dos niveles correspondi
 
 Dentro de la estructura de carpetas se nombran y numeran las secciones de forma consecutiva debido a que enmarcan contenidos y actividades que se relacionan entre ellas. Respecto a las actividades, estás no se numeran, indexan o se ordenan de forma sucesiva debido a que su estructura interna y ordenamiento puede modificarse o ajustarse por inclusión de nuevas actividades intermedias, actividades complementarias o el retiro de actividades que dentro de la gestión del curso se consideran obsoletas o han sido reemplazadas por una nueva actividad con contenidos actualizados.  
 
+> Tenga en cuenta que las actividades de un curso pueden ser utilizadas o citadas transversalmente en otros cursos y que al ser incluida numeración consecutiva, esta no coincidirá con la establecida en otros cursos. Por tal motivo no se recomienda numerar las actividades. 
 
 ### Estructura genérica de una actividad
 
@@ -120,7 +121,7 @@ Para el desarrollo de cada actividad se subdivide internamente el contenido incl
 | Actividades complementarias                   | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                                                                                                                                  | 3 minutos o menos                       |         |     ✓     |
 | Cierre                                        | Pieza publicitaria con información de la facultad y centro de estudios asociado.                                                                                                                                                                                    | 5 segundos o menos                      |    ✓    |     ✓     |
 
-Ejemplo de formato y localización del expositor para videos de apertura e introducción  
+<div align="center">Ejemplo de formato y localización del expositor para videos de apertura e introducción</div>  
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaIntroSeccion.svg)
 
 Ejemplo de formato y localización del expositor para videos de conceptos
