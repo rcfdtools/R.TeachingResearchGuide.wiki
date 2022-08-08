@@ -77,6 +77,34 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 |     :pencil2:      | `:pencil2:`          | Actividades complementarias a desarrollar por el estudiante.                                         |
 
 
+### Estructura genérica de un curso
+
+* Sección 1
+  * Actividad A
+  * Actividad B
+  * Actividad C
+* Sección 2
+  * Actividad A
+  * Actividad B
+  * Actividad C
+* Sección 3
+  * Actividad A
+  * Actividad B
+  * Actividad C
+
+
+
+### Formato para producción de videos
+
+| Secuencia    | Descripción                                        | Duración           |
+|--------------|----------------------------------------------------|--------------------|
+| Apertura     | Pieza publicitaria introductoria general de campus. | 5 segundos o menos |
+| Introducción |                                                    | |
+|              |                                                    | |
+|              |                                                    | |
+|              |                                                    | |
+
+Para bienvenida al curso e introducciones de cada sección 
 
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
