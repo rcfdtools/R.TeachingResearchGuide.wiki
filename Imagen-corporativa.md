@@ -122,6 +122,7 @@ Para el desarrollo de cada actividad se subdivide internamente el contenido incl
 | Cierre                                        | Pieza publicitaria con información de la facultad y centro de estudios asociado.                                                                                                                                                                                    | 5 segundos o menos                      |    ✓    |     ✓     |
 
 <div align="center">Ejemplo de formato y localización del expositor para videos de apertura e introducción</div>  
+
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaIntroSeccion.svg)
 
 Ejemplo de formato y localización del expositor para videos de conceptos
