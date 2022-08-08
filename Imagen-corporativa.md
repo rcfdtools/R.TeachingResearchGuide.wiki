@@ -79,6 +79,8 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 
 ### Estructura genérica de un curso
 
+Para la estructura general de los cursos, se utilizarán dos niveles correspondientes a Secciones y Actividades. 
+
 * Sección 1
   * Actividad A
   * Actividad B
@@ -92,19 +94,44 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
   * Actividad B
   * Actividad C
 
+Dentro de la estructura de carpetas se nombran y numeran las secciones de forma consecutiva debido a que enmarcan contenidos y actividades que se relacionan entre ellas. Respecto a las actividades, estás no se numeran, indexan o se ordenan de forma sucesiva debido a que su estructura interna y ordenamiento puede modificarse o ajustarse por inclusión de nuevas actividades intermedias, actividades complementarias o el retiro de actividades que dentro de la gestión del curso se consideran obsoletas o han sido reemplazadas por una nueva actividad con contenidos actualizados.  
+
+
+### Estructura genérica de una actividad
+
+Para el desarrollo de cada actividad se subdivide internamente el contenido incluyendo los siguientes elementos:
+
+
+
 
 
 ### Formato para producción de videos
 
-| Secuencia    | Descripción                                        | Duración           |
-|--------------|----------------------------------------------------|--------------------|
-| Apertura     | Pieza publicitaria introductoria general de campus. | 5 segundos o menos |
-| Introducción |                                                    | |
-|              |                                                    | |
-|              |                                                    | |
-|              |                                                    | |
+| Secuencia                    | Descripción                                                                                                                                                 | Duración                 | Sección | Actividad | 
+|:-----------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:-------:|:---------:|
+| Apertura                     | Pieza publicitaria introductoria general (animada o estática) con el logo de la institución.                                                                | 5 segundos o menos      |    ✓    |           |
+| Introducción                 | Aplica para introducciones de sección.                                                                                                                      | Depende de la actividad |    ✓    |           |
+| Conceptos                    | Explicación detallada de conceptos. Puede utilizar los contenidos embebidos dentro de la documentación wiki del curso o utilizar una presentación de apoyo. | Depende de la actividad |         |     ✓     |
+| Procedimiento                | Explicación de procedimientos detallados de aplicación, ejemplos prácticos, taller con herramientas computacionales.                                        | Depende de la actividad |         |     ✓     |
+| Actividades complementarias  | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                          | 3 minutos o menos       |         |     ✓     |
+| Cierre                       | Pieza publicitaria con información de la facultad y centro de estudios asociado.                                                                            | 5 segundos o menos      |    ✓    |           |
 
-Para bienvenida al curso e introducciones de cada sección 
+* Resolución: FHD 1920 x 1080p correspondiente a la relación 16:9 o resoluciones superiores siguiendo la misma relación de aspecto, p. ej. UHD 3840 x 2160p.
+* Posición de cuerpo: utilizando la regla de los cuartos horizontales y tercios verticales, ubicando el centro de la cabeza en el eje central de la división del último cuarto vertical y segundo tercio vertical.
+* Gesticulación: la localización del cuerpo dentro de la escena permite exponer las extremidades superiores para establecer comunicación subyacente mediantes gestos combinando movimientos de la cara, la cabeza y las extremidades.
+
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaIntroSeccion.svg)
+
+
+**Formato para presentaciones de apoyo**
+
+Para bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características
+
+* Fondo gris claro (R:248 G:248 B:248) sin patrones de diseño, marcas de agua, logotipos o cualquier otro elemento publicitario.
+* Fuente tipográfica: Segoe UI Light.
+* Color de texto: generales en color negro, texto de enfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
+
+
 
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
