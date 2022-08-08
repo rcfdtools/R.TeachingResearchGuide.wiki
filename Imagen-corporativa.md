@@ -105,22 +105,26 @@ Para el desarrollo de cada actividad se subdivide internamente el contenido incl
 
 
 
-### Formato para producción de videos
-
-| Secuencia                    | Descripción                                                                                                                                                 | Duración                 | Sección | Actividad | 
-|:-----------------------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------|:-------:|:---------:|
-| Apertura                     | Pieza publicitaria introductoria general (animada o estática) con el logo de la institución.                                                                | 5 segundos o menos      |    ✓    |           |
-| Introducción                 | Aplica para introducciones de sección.                                                                                                                      | Depende de la actividad |    ✓    |           |
-| Conceptos                    | Explicación detallada de conceptos. Puede utilizar los contenidos embebidos dentro de la documentación wiki del curso o utilizar una presentación de apoyo. | Depende de la actividad |         |     ✓     |
-| Procedimiento                | Explicación de procedimientos detallados de aplicación, ejemplos prácticos, taller con herramientas computacionales.                                        | Depende de la actividad |         |     ✓     |
-| Actividades complementarias  | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                          | 3 minutos o menos       |         |     ✓     |
-| Cierre                       | Pieza publicitaria con información de la facultad y centro de estudios asociado.                                                                            | 5 segundos o menos      |    ✓    |           |
+### Formato y secuencia para producción de videos
 
 * Resolución: FHD 1920 x 1080p correspondiente a la relación 16:9 o resoluciones superiores siguiendo la misma relación de aspecto, p. ej. UHD 3840 x 2160p.
-* Posición de cuerpo: utilizando la regla de los cuartos horizontales y tercios verticales, ubicando el centro de la cabeza en el eje central de la división del último cuarto vertical y segundo tercio vertical.
+* Posición de cuerpo: utilizando la regla de los cuartos horizontales y tercios verticales, ubicando el centro de la cabeza en el eje central de la división entre el tercer y último cuarto vertical y entre segundo y tercer tercio vertical.
 * Gesticulación: la localización del cuerpo dentro de la escena permite exponer las extremidades superiores para establecer comunicación subyacente mediantes gestos combinando movimientos de la cara, la cabeza y las extremidades.
 
+| Secuencia                                     | Descripción                                                                                                                                                                                                                                                         | Duración                                | Sección | Actividad | 
+|:----------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------|:-------:|:---------:|
+| Apertura                                      | Pieza publicitaria introductoria general (animada o estática) con el logo de la institución.                                                                                                                                                                        | 5 segundos o menos                      |    ✓    |     ✓     |
+| Introducción                                  | Introducción de sección explicando los objetivos generales y alcances.<br><br>Actividad explicando el alcance, objetivos particulares y requerimientos.<br>Presentación de apoyo.                                                                                   | Depende de la sección o de la actividad |    ✓    |     ✓     |
+| Conceptos y procedimiento general en diagrama | Explicación detallada de conceptos y procedimiento general mediante un diagrama o un pseudo procedimiento. Puede utilizar los contenidos embebidos dentro de la documentación wiki del curso o utilizar una presentación de apoyo siguiendo el formato establecido. | Depende de la actividad                 |         |     ✓     |
+| Procedimiento detallado                       | Explicación de procedimientos detallados de aplicación, ejemplos prácticos, taller con herramientas computacionales.                                                                                                                                                | Depende de la actividad                 |         |     ✓     |
+| Actividades complementarias                   | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                                                                                                                                  | 3 minutos o menos                       |         |     ✓     |
+| Cierre                                        | Pieza publicitaria con información de la facultad y centro de estudios asociado.                                                                                                                                                                                    | 5 segundos o menos                      |    ✓    |     ✓     |
+
+Ejemplo de formato y localización del expositor para videos de apertura e introducción  
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaIntroSeccion.svg)
+
+Ejemplo de formato y localización del expositor para videos de conceptos
+
 
 
 **Formato para presentaciones de apoyo**
