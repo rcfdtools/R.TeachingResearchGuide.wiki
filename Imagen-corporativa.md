@@ -168,6 +168,8 @@ Para la bienvenida al curso e introducciones de cada sección, se realiza una pr
 
 ### Diseño de vestuario para presentación en primera persona
 
+Para la grabación de clases en primera persona, se promueve el uso de la campaña publicitaria _Soy Escuela_ pero a nivel de cada facultad.
+
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSample.svg)
 
 Ejemplos para _Soy facultad_ 
