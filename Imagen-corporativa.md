@@ -172,10 +172,13 @@ Para la grabación de clases en primera persona, se promueve el uso de la campa�
 
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSample.svg)
 
-Ejemplos para _Soy facultad_ 
+<div align="center">
+
+Ejemplos para _Soy Escuela_ por programa académico. 
 
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSampleProgram.svg)
 
+</div>
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
 |-----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
