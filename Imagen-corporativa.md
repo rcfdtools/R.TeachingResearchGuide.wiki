@@ -130,33 +130,38 @@ Para el desarrollo de cada actividad, internamente se subdivide el contenido inc
 * Posición de cuerpo para explicación de conceptos y procedimientos detallados y para explicación de actividades complementarias: posición fija con o sin la utilización de transparencia mediante Chroma en tamaño de 320 x 320 píxeles y localizado en el centro del cuadrante inferior derecho.  
 * Gesticulación: la localización del cuerpo dentro de la escena permite exponer las extremidades superiores para establecer comunicación subyacente mediantes gestos combinando movimientos de la cara, la cabeza y las extremidades.
 
+Secuencia general para producción videográfica:
+
 | Secuencia                                     | Descripción                                                                                                                                                                                                                                                                             | Duración                                | Sección | Actividad | 
 |:----------------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------|:-------:|:---------:|
 | Apertura                                      | Pieza publicitaria introductoria general (animada o estática) con el logo de la institución. Pieza oficial institucional.                                                                                                                                                               | 5 segundos o menos                      |    ✓    |     ✓     |
 | Introducción                                  | Introducción de sección explicando los objetivos generales y alcances.<br><br>Actividad explicando el alcance, objetivos particulares y requerimientos.<br><br>Presentación de apoyo.                                                                                                   | Depende de la sección o de la actividad |    ✓    |     ✓     |
 | Conceptos y procedimiento general en diagrama | Explicación detallada de conceptos y procedimiento general mediante un diagrama o un pseudo procedimiento. Puede utilizar los contenidos embebidos dentro de la documentación wiki del curso o utilizar una presentación de apoyo siguiendo el formato estandarizado de la institución. | Depende de la actividad                 |         |     ✓     |
 | Procedimiento detallado                       | Explicación de procedimientos detallados paso a paso, ejemplos prácticos, taller con herramientas computacionales. (No todas las clases incluyen este componente debido a que puede tratarse de una clase conceptual).                                                                  | Depende de la actividad                 |         |     ✓     |
-| Actividades complementarias                   | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                                                                                                                                                      | 3 minutos o menos                       |         |     ✓     |
+| Actividades complementarias                   | Listado y explicación de actividades complementarias que debe ser desarrolladas por el estudiante.                                                                                                                                                                                      | 3 minutos o menos                       |    ✓    |     ✓     |
 | Cierre                                        | Pieza publicitaria con información de la facultad y centro de estudios asociado. Pieza oficial institucional.                                                                                                                                                                           | 5 segundos o menos                      |    ✓    |     ✓     |
 
 <div align="center">Ejemplo de formato y localización del expositor para videos de apertura e introducción</div>  
 
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaIntroSeccion.svg)
 
+> La disposición presentada en la figura anterior, permite que se aproveche el espacio de 3 de los 4 tercios izquierdos para la inclusión de las explicaciones específicas utilizando la presentación de apoyo.
+
 <div align="center">Ejemplo de formato y localización del expositor para desarrollo de actividades que requieren de explicación de procedimientos paso a paso, ejemplos prácticos o utilización de herramientas computacionales.</div>
 
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/FormatoPantallaActividad.svg)
 
+> La disposition presentada en la figura anterior no interfiere con las explicaciones detalladas realizadas durante la sesión. Cuando se trate de la explicación de herramientas computacionales, se recomienda no utilizar el video en primera persona. 
 
-**Formato para presentaciones de apoyo**
+**Formato para presentaciones de apoyo (por [juanrodace](https://github.com/juanrodace))
 
-Para bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características
+Para bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características:
 
 * Fondo gris claro (R:248 G:248 B:248) sin patrones de diseño, marcas de agua, logotipos o cualquier otro elemento publicitario.
 * Fuente tipográfica: Segoe UI Light.
-* Color de texto: generales en color negro, texto de enfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
+* Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
-
+Descarga [aquí :open_file_folder:]() 
 
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
