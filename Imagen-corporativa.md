@@ -153,7 +153,8 @@ Secuencia general para producción videográfica:
 
 > La disposition presentada en la figura anterior no interfiere con las explicaciones detalladas realizadas durante la sesión. Cuando se trate de la explicación de herramientas computacionales, se recomienda no utilizar el video en primera persona. 
 
-**Formato para presentaciones de apoyo (por [juanrodace](https://github.com/juanrodace))
+**Formato para presentaciones de apoyo** (por [juanrodace](https://github.com/juanrodace))  
+[Hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860)
 
 Para bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características:
 
@@ -161,7 +162,7 @@ Para bienvenida al curso e introducciones de cada sección, se realiza una prese
 * Fuente tipográfica: Segoe UI Light.
 * Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
-Descarga [aquí :open_file_folder:]() 
+Descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideos.pptx) 
 
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
