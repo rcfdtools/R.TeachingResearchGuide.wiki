@@ -122,7 +122,7 @@ Para el desarrollo de cada actividad, internamente se subdivide el contenido inc
 
 > Dentro de las actividades no se utiliza el nivel jerárquico 1 correspondiente a títulos principales o en HTML el nivel H1, debido a que la jerarquía principal de nivel 1 es utilizada por la sección.
 
-En el [este enlace](https://github.com/rcfdtools/R.LTWB/tree/main/Section03/CNEStation) encontrarás un ejemplo con los elementos descritos anteriormente que hacen parte de una clase o activida.
+En [este enlace](https://github.com/rcfdtools/R.LTWB/tree/main/Section03/CNEStation) encontrarás un ejemplo con los elementos descritos anteriormente que hacen parte de una clase o actividad.
 
 
 ### Formato y secuencia para producción de videos
@@ -155,6 +155,7 @@ Secuencia general para producción videográfica:
 
 > La disposition presentada en la figura anterior no interfiere con las explicaciones detalladas realizadas durante la sesión. Cuando se trate de la explicación de herramientas computacionales, se recomienda no utilizar el video en primera persona. 
 
+
 ### Formato para presentaciones de apoyo  
 (por [juanrodace](https://github.com/juanrodace), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideos.pptx)). 
 
@@ -165,6 +166,13 @@ Para la bienvenida al curso e introducciones de cada sección, se realiza una pr
 * Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
 
+### Diseño de vestuario para presentación en primera persona
+
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSample.svg)
+
+Ejemplos para _Soy facultad_ 
+
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSampleProgram.svg)
 
 
 | [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
