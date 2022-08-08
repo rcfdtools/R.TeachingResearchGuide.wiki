@@ -79,7 +79,7 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 
 ### Estructura genérica de un curso
 
-Para la estructura general de los cursos, se utilizarán dos niveles correspondientes a secciones y actividades. 
+Para la estructura general de los cursos, se utilizarán dos niveles correspondientes a secciones y actividades para facilitar la navegabilidad entre clases y para facilitar la administración de los directorios o carpetas asociadas. 
 
 * Sección 1
   * Actividad A
