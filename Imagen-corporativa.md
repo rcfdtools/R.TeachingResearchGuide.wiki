@@ -25,10 +25,12 @@ Texto descriptivo a pie de imagen
 
 <div align="center">
 
-### Colores genéricos por facultad
+### Colores genéricos generales y por facultad
 
 | Facultad                   | Hexadecimal                                                                                                                              | RGB           |
 |:---------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------|:--------------|
+| Escuela general            | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconEscuelaGeneral.svg) #990000         | 153, 0, 0     |
+| Escuela realce             | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconEscuelaRealce.svg) #333333          | 51, 51, 51    |
 | Ingeniería Civil           | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaCivil.svg) #990000        | 153, 0, 0     |
 | Ingeniería Industrial      | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaIndustrial.svg) #CC6633   | 204, 102, 51  |
 | Ingeniería Eléctrica       | ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/IconIngenieriaElectrica.svg) #210042    | 33, 0, 66     |
@@ -44,6 +46,8 @@ Texto descriptivo a pie de imagen
 
 </div>
 
+> El color institucional es el mismo utilizado por la Factultad de Ingeniería Civil.
+> 
 > Para diagramas de clasificación e ilustraciones se utiliza el color de contorno o de relleno específico de cada facultad.
 
 Ejemplo estilo 1 - diagrama de clasificación con borde en color genérico desde [Microsoft Visio 2019](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.graph/R.TeachingResearchGuide.vsdx) por [juanrodace](https://github.com/juanrodace)
@@ -157,11 +161,11 @@ Secuencia general para producción videográfica:
 
 
 ### Formato para presentaciones de apoyo  
-(por [juanrodace](https://github.com/juanrodace), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideos.pptx)). 
+(por [juanrodace](https://github.com/juanrodace), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideo.pptx)). 
 
 Para la bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características:
 
-* Fondo gris claro (R:248 G:248 B:248) sin patrones de diseño, marcas de agua, logotipos o cualquier otro elemento publicitario.
+* Fondo gris claro (R:240 G:240 B:240) sin patrones de diseño, marcas de agua, logotipos o cualquier otro elemento publicitario.
 * Fuente tipográfica: Segoe UI Light.
 * Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
