@@ -167,8 +167,27 @@ Para la bienvenida al curso e introducciones de cada sección, se realiza una pr
 
 * Fondo gris claro (R:240 G:240 B:240) sin patrones de diseño, marcas de agua, logotipos o cualquier otro elemento publicitario.
 * Fuente tipográfica: Segoe UI Light.
-* Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
+* Color de texto: títulos en negro, generales en color negro al 25%, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
+Estilos predefinidos en la plantilla
+* Tema global de R.TeachingResearchGuide
+* Diapositiva de bienvenida e introducción
+* Título y objetos con expositor
+* Título y objetos sin expositor
+* Encabezado de sección con expositor
+* Encabezado de sección sin expositor
+* Dos objetos con expositor
+* Dos objetos sin expositor
+* Comparación con expositor
+* Comparación sin expositor
+* Solo el título con expositor
+* Solo el título sin expositor
+* En blanco
+* Contenido con título sin expositor
+* Imagen con título con expositor
+* Imagen con título sin expositor
+
+Ejemplo de diapositiva de bienvenida o introducción  
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideoIntroSample.png)
 
 
