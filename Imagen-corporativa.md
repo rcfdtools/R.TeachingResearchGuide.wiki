@@ -189,6 +189,7 @@ Estilos predefinidos en la plantilla
 
 Ejemplo de diapositiva de bienvenida o introducción  
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideoIntroSample.png)
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideoNewSlideSample.png)
 
 
 ### Diseño de vestuario para presentación en primera persona
