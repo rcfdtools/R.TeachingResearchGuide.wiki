@@ -161,7 +161,7 @@ Secuencia general para producción videográfica:
 
 
 ### Formato para presentaciones de apoyo  
-(por [juanrodace](https://github.com/juanrodace), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideo.pptx)). 
+(por [juanrodace](https://github.com/juanrodace) y [rcfdtools](https://github.com/rcfdtools), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideo.pptx)). 
 
 Para la bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características:
 
