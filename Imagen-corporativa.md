@@ -169,6 +169,8 @@ Para la bienvenida al curso e introducciones de cada sección, se realiza una pr
 * Fuente tipográfica: Segoe UI Light.
 * Color de texto: generales en color negro, texto de énfasis en negritas y texto de resalte utilizando como fondo el color genérico de la facultad y el texto interno en color blanco o negro dependiendo del contraste.
 
+![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideoIntroSample.png)
+
 
 ### Diseño de vestuario para presentación en primera persona
 
