@@ -81,9 +81,13 @@ Ejemplo estilo 3 - diagrama de clasificación con fuente y conectores en color g
 |     :pencil2:      | `:pencil2:`          | Actividades complementarias a desarrollar por el estudiante.                                         |
 
 
-### Estructura genérica de un curso
+### Estructura genérica de un curso, una investigación o un repositorio
 
 Para la estructura general de los cursos, se utilizarán dos niveles correspondientes a secciones y actividades para facilitar la navegabilidad entre clases y la administración de los directorios o carpetas asociadas. 
+
+| Curso teórico                                                                                                                                                                                                    | Curso teórico y práctico | Investigación | e-book |
+|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|---------------|--------|
+| * Sección 1<br>  * Actividad A<br>  * Actividad B<br>  * Actividad C* Sección 2<br>  * Actividad A<br>  * Actividad B<br>  * Actividad C<br>* Sección 3<br>  * Actividad A<br>  * Actividad B<br>  * Actividad C |                          |               |        | 
 
 * Sección 1
   * Actividad A
@@ -97,6 +101,13 @@ Para la estructura general de los cursos, se utilizarán dos niveles correspondi
   * Actividad A
   * Actividad B
   * Actividad C
+
+
+### Carpetas con archivos comunes
+
+
+
+
 
 Dentro de la estructura de carpetas se nombran y numeran las secciones de forma consecutiva debido a que enmarcan contenidos y actividades que se relacionan entre ellas. Respecto a las actividades, estás no se numeran, indexan o se ordenan de forma sucesiva debido a que su estructura interna y ordenamiento puede modificarse o ajustarse por inclusión de nuevas actividades intermedias, actividades complementarias o el retiro de actividades que dentro de la gestión del curso se consideran obsoletas o han sido reemplazadas por una nueva actividad con contenidos actualizados.  
 
