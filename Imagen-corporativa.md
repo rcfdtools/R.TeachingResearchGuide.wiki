@@ -87,8 +87,8 @@ Para la estructura general de los cursos, se utilizarán dos niveles para facili
 
 | Elemento        | Curso teórico                | Curso teórico y práctico                                                           | Investigación             | e-book                        |
 |:----------------|:-----------------------------|:-----------------------------------------------------------------------------------|:--------------------------|:------------------------------|
-| Jerarquía       | Compuesto por temas y clases | Compuesto por secciones y actividades                                              | Capítulos y sub-capítulos | Capítulos y sub-capítulos     | 
-| Caso de estudio | Ejemplos teóricos            | Caso de estudio general y/o casos de estudios particulares por sección o actividad | Caso de estudio único     | Ejemplos teóricos y prácticos | 
+| **Jerarquía**       | Compuesto por temas y clases | Compuesto por secciones y actividades                                              | Capítulos y sub-capítulos | Capítulos y sub-capítulos     | 
+| **Caso de estudio** | Ejemplos teóricos            | Caso de estudio general y/o casos de estudios particulares por sección o actividad | Caso de estudio único     | Ejemplos teóricos y prácticos | 
 
 Estructura ejemplo para un curso teórico y práctico:  
 
