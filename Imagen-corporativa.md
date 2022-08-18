@@ -197,6 +197,8 @@ Secuencia general para producción videográfica:
 ### Formato para presentaciones de apoyo  
 (por [juanrodace](https://github.com/juanrodace) y [rcfdtools](https://github.com/rcfdtools), [hilo de discusión](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2#discussioncomment-3327860), descarga [aquí :open_file_folder:](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.layouts/PlantillaVideo.pptx)). 
 
+Caso de estudio: Universidad Escuela Colombiana de Ingeniería - Julio Garavito
+
 Para la bienvenida al curso e introducciones de cada sección, se realiza una presentación en primera persona con las siguientes características:
 
 * Tamaño: widescreen relación 16:9, ancho 33.867cm y alto 19.05cm.
@@ -233,6 +235,8 @@ Ejemplo de diapositiva de bienvenida o introducción
 
 ### Diseño de vestuario para presentación en primera persona
 
+Caso de estudio: Universidad Escuela Colombiana de Ingeniería - Julio Garavito
+
 Para la grabación de clases en primera persona, se promueve el uso de la campaña publicitaria _Soy Escuela_ pero a nivel de cada facultad o programa.
 
 ![R.TeachingResearchGuide](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/.icons/TShritPoloSample.svg)
@@ -245,5 +249,5 @@ Ejemplos para _Soy Escuela_ por programa académico.
 
 </div>
 
-| [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
-|-----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| [:house: Inicio](https://github.com/rcfdtools/R.TeachingResearchGuide/wiki) | [:beginner: Ayuda / Colabora](https://github.com/rcfdtools/R.TeachingResearchGuide/discussions/2) |
+|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
