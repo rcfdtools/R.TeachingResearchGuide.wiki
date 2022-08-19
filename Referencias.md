@@ -17,3 +17,10 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * https://docs.github.com/es/desktop
 * https://saasradar.net/herramientas-desarrollo-colaborativo/
 
+
+### Diseño gráfico
+
+* https://htmlcolorcodes.com/color-picker/
+* https://www.w3schools.com/colors/colors_picker.asp
+* https://imagecolorpicker.com/color-code/be2545
+
