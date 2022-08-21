@@ -16,6 +16,7 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * https://processbliss.com/difference-between-policy-process-procedure/
 * https://docs.github.com/es/desktop
 * https://saasradar.net/herramientas-desarrollo-colaborativo/
+* https://docs.github.com/en/get-started/quickstart/github-glossary
 
 
 ### Diseño gráfico
