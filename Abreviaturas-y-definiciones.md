@@ -20,5 +20,6 @@
 |-----------|------------------------------------------------------------------|
 | .md       | Markdown                                                         |
 | .xml      | Extensible Markup Language for Application programming interface |
+| .svg      | Scalable Vector Graphics                                         |
 
 
