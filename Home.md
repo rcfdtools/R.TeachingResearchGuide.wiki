@@ -29,3 +29,5 @@ En esta guía encontrará diferentes microcontenidos, enlaces y ayudas para la c
 | Gestión con Visual Studio Code | Visual Studio Code (VS Code) es un editor de código fuente multilenguaje que permite la gestión y publicación de proyectos en GitHub,                                                                                                                           |
 
 [^1]: https://docs.github.com/es/desktop/installing-and-configuring-github-desktop/overview/getting-started-with-github-desktop
+
+...
